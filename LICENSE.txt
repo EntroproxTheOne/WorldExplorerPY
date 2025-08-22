@@ -1,0 +1,28 @@
+
+---
+
+## ⚠️ Notes & Limitations
+
+1. **Google Earth 3D Mesh**: Not directly accessible via public API. We use **elevation + satellite** as a proxy.
+2. **Minecraft World Format**: Full Anvil (`.mca`) writing is complex. This is a **simplified demo**. Use libraries like [`pymclevel`](https://github.com/pymclevel/pymclevel) or [`amulet-core`](https://github.com/Amulet-Team/Amulet-Core) for full support.
+3. **Accuracy**: You can improve block placement with real biome detection (e.g., via Overpass API).
+4. **Performance**: Use threading to avoid GUI freeze.
+
+---
+
+## ✅ Next Steps (Advanced)
+
+- Use **QGIS + GDAL** for real geospatial processing
+- Integrate **OpenStreetMap** for buildings
+- Add **biome mapping** from climate data
+- Support **Amulet API** for real Minecraft world editing
+
+---
+
+Would you like me to:
+
+- Generate a GitHub repo with this code?
+- Improve the exporter to support real Anvil format?
+- Add a map picker (like Leaflet in Python)?
+
+Let me know! 🚀

@@ -1,0 +1,12 @@
+requests
+Pillow
+numpy
+matplotlib
+py7zlib                  # For reading SRTM .hgt files
+nbt                      # For Minecraft NBT editing
+pyqt5                    # Or tkinter (built-in), but PyQt5 better for GUI
+geographiclib
+python-dotenv
+
+
+pip install -r requirements.txt

@@ -1,0 +1,18 @@
+minecraft-earth-builder/
+│
+├── main.py                     # Entry point (GUI launcher)
+├── README.md                   # Project documentation
+├── requirements.txt            # Dependencies
+│
+├── src/
+│   ├── gui.py                  # GUI using Tkinter or PyQt5
+│   ├── downloader.py           # Fetch elevation & satellite data
+│   ├── terrain.py              # Process heightmap and generate blocks
+│   ├── exporter.py             # Export to Minecraft world
+│   └── config.py               # Settings and constants
+│
+├── assets/
+│   └── icons/                  # Optional icons
+│
+└── output/
+    └── worlds/                 # Generated Minecraft worlds
