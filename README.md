@@ -2,7 +2,7 @@
 
 Convert real-world terrain from Google Earth into a Minecraft world!
 
-![Demo](assets/demo.png)
+![LOGO](icon.png)
 
 ## 🚀 Features
 
